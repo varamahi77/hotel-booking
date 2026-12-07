@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia Stay - Hotel Booking System",
+  "description": "Full-stack Java Spring Boot, PostgreSQL, and React TypeScript hotel booking platform with search, reservations, simulated payments, and admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
